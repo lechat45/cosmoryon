@@ -1,0 +1,60 @@
+COSMORYON - free demo for Windows
+=================================
+
+An ocean planet in the real solar system, from the waves to the galaxy.
+
+START
+1. Right-click the zip file, choose "Extract all", and keep all the files together.
+2. Open Cosmoryon.exe. Nothing to install.
+3. If Windows says "Windows protected your PC", click "More info", then "Run anyway", but only if the file comes from
+   the official Cosmoryon website. Windows shows this message for programs it does not know yet.
+   If there is no "Run anyway" button, do not turn off any protection: tell us, the address is on the website.
+
+YOU NEED
+- Windows 10 or 11, 64-bit
+- A graphics card that supports Direct3D 11, with an up-to-date driver
+- About 100 MB of disk space
+The picture quality adapts to your PC by itself. If something does not work, please tell us: the address is on the website.
+
+CONTROLS
+  Right mouse button + move   look around
+  Mouse wheel                 go up, go down, travel away
+  0 to 9, L                   Sun, planets, Moon
+  F2                          stars and planet Studio
+  Ctrl + F                    search for a body, a star, a black hole, a place
+  I                           guided tour
+  F1                          settings (language, quality, weather...)
+  F3                          observation journal: the picture and its values, as an image or a PDF ("observations" folder)
+  F12                         screenshot, saved in the "captures" folder
+  Esc                         go back
+
+TRY THIS
+- The Studio (F2, then a planet): change a setting and the planet follows. "Copy the sharing code" gives a short text to
+  send in a message; "Import a code" reads it, shows a preview, then applies the settings. An incomplete or altered
+  code is refused. The code holds settings only, nothing else.
+- Sound (right-hand panel, "Mood" section): off at first. The sound of the air is computed from the pressure, temperature
+  and makeup of the atmosphere. It is a simulation, not a recording. In a vacuum: silence.
+
+INTERNET
+The program works offline. It goes online only:
+- at startup, to read one small file on the Cosmoryon website and tell you if a newer version exists
+  (you can turn this off: Settings, General, "Check for updates"; or delete the file maj.ini);
+- when you click "Download" for a star catalog or for satellites.
+It sends no personal data and has no account and no tracking.
+
+UPDATES
+When a newer version exists, a message says so and a button appears in Settings, "About" tab. Only the changed files
+are downloaded, and each one is checked before it is installed. Your settings stay. The replaced files are kept in
+"version_precedente".
+
+REAL OR IMAGINED?
+Planets, moons, eclipses, satellites, nearby stars: positions computed from published data.
+Weather and ocean: a simulation. It is not a forecast, and this Earth has no land.
+Surfaces of exoplanets: imagined by the program from their measured properties, and labeled as such.
+
+IN THIS DEMO
+The detailed maps of Io, Europa, Ganymede, Callisto and Pluto are not included, because their terms do not clearly
+allow us to share them. The program draws a simplified surface for these five worlds instead.
+
+License: personal, non-commercial use, see LICENSE.txt
+Credits: see CREDITS.txt

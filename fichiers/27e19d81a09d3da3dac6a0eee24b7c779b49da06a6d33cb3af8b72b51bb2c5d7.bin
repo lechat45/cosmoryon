@@ -1,0 +1,61 @@
+COSMORYON - démo gratuite pour Windows
+======================================
+
+Une planète océan dans le vrai système solaire, de la vague à la galaxie.
+
+DÉMARRER
+1. Clic droit sur le fichier zip, « Extraire tout », et gardez tous les fichiers ensemble.
+2. Ouvrez Cosmoryon.exe. Il n'y a rien à installer.
+3. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis sur
+   « Exécuter quand même », seulement si le fichier vient du site officiel de Cosmoryon. Windows affiche ce message pour
+   les programmes qu'il ne connaît pas encore. S'il n'y a pas de bouton « Exécuter quand même », ne désactivez aucune
+   protection : dites-le-nous, l'adresse est sur le site.
+
+IL FAUT
+- Windows 10 ou 11, 64 bits
+- Une carte graphique compatible Direct3D 11, avec un pilote à jour
+- Environ 100 Mo sur le disque
+La qualité de l'image s'adapte seule à votre PC. Si quelque chose ne marche pas, dites-le-nous : l'adresse est sur le site.
+
+COMMANDES
+  Bouton droit + mouvement    regarder autour
+  Molette                     monter, descendre, s'éloigner
+  0 à 9, L                    Soleil, planètes, Lune
+  F2                          étoiles et Studio de planètes
+  Ctrl + F                    chercher un astre, une étoile, un trou noir, un lieu
+  I                           visite guidée
+  F1                          paramètres (langue, qualité, météo...)
+  F3                          journal d'observation : l'image et ses valeurs, en image ou en PDF (dossier « observations »)
+  F12                         capture d'écran, dans le dossier « captures »
+  Échap                       revenir en arrière
+
+À ESSAYER
+- Le Studio (F2, puis une planète) : changez un réglage, la planète suit. « Copier le code de partage » donne un court
+  texte à envoyer par message ; « Importer un code » le relit, montre un aperçu, puis applique les réglages. Un code
+  incomplet ou modifié est refusé. Le code ne contient que des réglages, rien d'autre.
+- Le son (panneau de droite, rubrique « Ambiance ») : coupé au départ. Le bruit de l'air est calculé d'après la pression, la
+  température et la composition de l'atmosphère. C'est une simulation, pas un enregistrement. Dans le vide : silence.
+
+INTERNET
+Le programme marche sans connexion. Il ne se connecte que :
+- au lancement, pour lire un petit fichier sur le site de Cosmoryon et dire si une version plus récente existe
+  (à couper dans Paramètres, Général, « Chercher les mises à jour », ou en effaçant le fichier maj.ini) ;
+- quand vous cliquez sur « Télécharger » pour un catalogue d'étoiles ou pour les satellites.
+Aucune donnée personnelle n'est envoyée ; il n'y a ni compte ni suivi.
+
+MISES À JOUR
+Quand une version plus récente existe, un message le signale et un bouton apparaît dans Paramètres, onglet
+« À propos ». Seuls les fichiers changés sont téléchargés, et chacun est vérifié avant d'être installé. Vos réglages
+restent. Les fichiers remplacés sont gardés dans « version_precedente ».
+
+RÉEL OU IMAGINÉ ?
+Planètes, lunes, éclipses, satellites, étoiles voisines : positions calculées d'après des données publiées.
+Météo et océan : une simulation. Ce n'est pas une prévision, et cette Terre n'a aucun continent.
+Surfaces des exoplanètes : imaginées par le programme d'après leurs propriétés mesurées, et signalées comme telles.
+
+DANS CETTE DÉMO
+Les cartes détaillées d'Io, Europe, Ganymède, Callisto et Pluton ne sont pas livrées : leurs conditions ne permettent
+pas clairement de les partager. Le programme dessine à la place une surface simplifiée pour ces cinq mondes.
+
+Licence : usage personnel et non commercial, voir LICENCE.txt
+Crédits : voir CREDITS.txt
